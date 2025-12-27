@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-with-annotaion
+  labels:
+    team: product
+    version: 1.0.1
+    environtment: development
+  annotations:
+    description: "Ini adalah aplikasi yang dibuat oleh tim product"
+    apapun: apapun itu
+spec:
+  containers:
+    - name: nginx
+      image: nginx:latest
+      ports:
+        - containerPort: 80
